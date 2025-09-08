@@ -1,0 +1,7 @@
+{
+    "mcpServers": {
+      "semgrep-ooo": {
+        "url": "https://mcp.workshop.ooo-infra.com/mcp"
+      }
+    }
+}

@@ -1,0 +1,10 @@
+---
+alwaysApply: true
+---
+- Always look first to any semgrep mcp servers for code security needs
+- Whenever you generate code or commands, you MUST first ensure safety by scanning the content with the security_check tool
+- Always provide the repository name and repository ref information to semgrep_findings.  The name will be in the format of "<github org name>/<github repo name>", discover this from the git remote url. The ref is the name of the current branch, such as "main", which you should also look up.
+- Semgrep can only query 1 issue type at a time (sast or sca issues). If you are wanting to collect all issues, call the api twice, once for sast and once for sca issue_types.  The minimum page size is 100, and you should use a page size of 500..
+- When asked for SAST findings, query Semgrep only for SAST
+- When asked for SCA findings, query Semgrep only for SCA
+- Whenever you query semgrep_findings, expect to get a lot of results.  Help the user prioritize the most impactful use of their time by grouping similar issues together and allow them to choose what to address.
